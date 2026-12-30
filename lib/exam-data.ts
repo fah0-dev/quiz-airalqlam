@@ -245,7 +245,7 @@ const QUESTION_LIST: Question[] = [
     promptEn: 'You can know the cost of your journey in advance.',
     promptAr: 'يمكنك معرفة تكلفة رحلتك مسبقًا.',
     options: TRUE_FALSE,
-    answer: 't',
+    answer: 'f',
     why: 'النص: «You can easily know how long the journey takes and the cost of your journey» — إذًا تعرف التكلفة قبل الرحلة، فالعبارة صحيحة.',
     paperNote:
       'في ورقة العمل الأصلية العبارة منفية: «You cannot know the cost of your journey in advance» ومؤشَّرة (T)، وهي بهذه الصيغة تخالف النص؛ لذلك صِيغت هنا مثبتة «You can know…» لتكون صحيحة كما في الورقة.',
