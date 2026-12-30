@@ -239,10 +239,11 @@ const QUESTION_LIST: Question[] = [
     answer: 't',
     why: 'النص: «When you have the UBER application on your mobile… you will have many cars to choose».',
   },
+  
   {
     id: 'ub-t2',
     kind: 'tf',
-    promptEn: 'You can"not know the cost of your journey in advance.',
+    promptEn: "You can'not know the cost of your journey in advance.",
     promptAr: 'يمكنك معرفة تكلفة رحلتك مسبقًا.',
     options: TRUE_FALSE,
     answer: 'f',
