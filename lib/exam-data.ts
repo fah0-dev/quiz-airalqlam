@@ -242,7 +242,7 @@ const QUESTION_LIST: Question[] = [
   {
     id: 'ub-t2',
     kind: 'tf',
-    promptEn: 'You can know the cost of your journey in advance.',
+    promptEn: 'You can"not know the cost of your journey in advance.',
     promptAr: 'يمكنك معرفة تكلفة رحلتك مسبقًا.',
     options: TRUE_FALSE,
     answer: 'f',
